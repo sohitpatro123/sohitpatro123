@@ -5,7 +5,7 @@
 
 I’m curious about what AI can do and how computers work. 🤖 I like learning by building things and testing ideas. 🛠️
 
-In my free time, I like watching Netflix 🍿, reading 📚, and going for walks 🚶.
+In my free time, I like watching Netflix 🍿 and reading 📚.
 
 Feel free to reach out!
 
