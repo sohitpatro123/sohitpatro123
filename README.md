@@ -3,9 +3,10 @@
 ![Hello, my name is Sohit. Let's connect!](banner.svg)
 
 
-I’m curious about what AI can do and how computers work. 🤖 I like learning by building things and testing ideas. 🛠️
+I’m curious about what AI can do and how computers work. 🖥️ 
+I like learning by building things and testing ideas. 🛠️
 
-In my free time, I like watching Netflix 🍿 and reading 📚.
+In my free time, I like watching Netflix and reading.
 
 Feel free to reach out!
 
