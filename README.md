@@ -2,6 +2,7 @@
 
 ![Hello, my name is Sohit. Let's connect!](banner.svg)
 
+Hello! 👋 My name is **Sohit Patro**, and I'm a Computer Science student at Georgia Tech. 🏫
 
 I’m curious about what AI can do and how computers work. 🤖 I like learning by building things and testing ideas. 🛠️
 
