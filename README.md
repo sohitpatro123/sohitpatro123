@@ -1,4 +1,4 @@
-# 👋, Welcome!
+# 👋
 
 ![Hello, my name is Sohit. Let's connect!](banner.svg)
 
