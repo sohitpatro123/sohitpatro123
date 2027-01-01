@@ -7,7 +7,7 @@ Hi! I'm Sohit and I'm a CS student at Georgia Tech. I’m fascinated by how comp
 
 #### Today's joke
 <!-- JOKE_START -->
-Remember, the best angle to approach a problem from is the "try" angle. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
+Don't tell secrets in corn fields. Too many ears around. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
 <!-- JOKE_END -->
 
 Feel free to reach out!
