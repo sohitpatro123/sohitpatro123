@@ -7,7 +7,7 @@ Hi! I'm Sohit and I'm a CS student at Georgia Tech. I’m fascinated by how comp
 
 #### Today's joke
 <!-- JOKE_START -->
-*Today a girl said she recognized me from vegetarian club, but I’m sure I’ve never met herbivore.*
+Remember, the best angle to approach a problem from is the "try" angle. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
 <!-- JOKE_END -->
 
 Feel free to reach out!
