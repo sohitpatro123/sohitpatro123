@@ -14,7 +14,8 @@ req = urllib.request.Request(
 response = urllib.request.urlopen(req)
 data = json.loads(response.read().decode('utf-8'))
 
-joke_text = f"*{data['joke']}*"
+clean_joke = data['joke'].strip().replace('\n', ' ')
+joke_text = f"{clean_joke} (Source: [icanhazdadjoke](https://icanhazdadjoke.com))"
 
 # Read the current README
 with open("README.md", "r", encoding="utf-8") as file:
