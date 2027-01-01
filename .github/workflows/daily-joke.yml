@@ -2,8 +2,8 @@ name: Update README with Daily Joke
 
 on:
   schedule:
-    # Runs Monday-Friday at 9:00 AM EST (14:00 UTC)
-    - cron: '0 14 * * 1-5'
+    # Runs every day (including weekends) at 9:00 AM EST (14:00 UTC)
+    - cron: '0 14 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+
+      - name: Install dependencies
+        run: pip install holidays
 
       - name: Run joke script
         env:
