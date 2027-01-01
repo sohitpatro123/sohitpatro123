@@ -7,7 +7,7 @@ Hi! I'm Sohit and I'm a CS student at Georgia Tech. I’m fascinated by how comp
 
 #### Today's joke
 <!-- JOKE_START -->
-"Dad, I'm hungry." Hello, Hungry. I'm Dad. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
+I've started telling everyone about the benefits of eating dried grapes. It's all about raisin awareness. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
 <!-- JOKE_END -->
 
 Feel free to reach out!
