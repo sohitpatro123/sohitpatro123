@@ -5,7 +5,7 @@
 
 Hi! I'm Sohit and I'm a CS student at Georgia Tech. I’m fascinated by how computers work and what AI can do. I like learning by building projects and testing out new ideas. When I’m away from the keyboard, you’ll usually find me reading or watching Netflix.
 
-### Today's joke
+#### Today's joke
 <!-- JOKE_START -->
 <!-- JOKE_END -->
 
