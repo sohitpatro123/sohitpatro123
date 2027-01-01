@@ -2,13 +2,19 @@ import re
 import urllib.request
 import json
 
-# Fetch a random programming joke
-url = "https://appspot.com"
-req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+# Fetch a random dad joke
+url = "https://icanhazdadjoke.com"
+req = urllib.request.Request(
+    url, 
+    headers={
+        'Accept': 'application/json',
+        'User-Agent': 'GitHub-Readme-Joke-Updater'
+    }
+)
 response = urllib.request.urlopen(req)
-data = json.loads(response.read().decode('utf-8'))[0]
+data = json.loads(response.read().decode('utf-8'))
 
-joke_text = f"**{data['setup']}**\n\n*{data['punchline']}*"
+joke_text = f"*{data['joke']}*"
 
 # Read the current README
 with open("README.md", "r", encoding="utf-8") as file:
