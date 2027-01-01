@@ -1,0 +1,33 @@
+name: Update README with Daily Joke
+
+on:
+  schedule:
+    # Runs every day at 00:00 UTC (7:00 PM EST)
+    - cron: '0 0 * * *'
+  # Allows you to run it manually from the Actions tab to test
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Run joke script
+        run: python update_joke.py
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily joke" && git push)
