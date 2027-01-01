@@ -7,7 +7,7 @@ Hi! I'm Sohit and I'm a CS student at Georgia Tech. I’m fascinated by how comp
 
 #### Today's joke
 <!-- JOKE_START -->
-Don't tell secrets in corn fields. Too many ears around. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
+"Dad, I'm hungry." Hello, Hungry. I'm Dad. (Source: [icanhazdadjoke](https://icanhazdadjoke.com))
 <!-- JOKE_END -->
 
 Feel free to reach out!
