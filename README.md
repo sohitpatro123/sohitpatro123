@@ -7,7 +7,7 @@ Hi! I'm Sohit and I'm a CS student at Georgia Tech. I’m fascinated by how comp
 
 #### Today's joke
 <!-- JOKE_START -->
-I never wanted to believe that my Dad was stealing from his job as a road worker. But when I got home, all the signs were there.
+*Today a girl said she recognized me from vegetarian club, but I’m sure I’ve never met herbivore.*
 <!-- JOKE_END -->
 
 Feel free to reach out!
