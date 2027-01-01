@@ -8,7 +8,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 import holidays
 
-# 1. Check if today is a US public holiday in Eastern Time
+# Check if today is a US public holiday in Eastern Time
 today_est = datetime.now(ZoneInfo("America/New_York")).date()
 us_holidays = holidays.US(years=today_est.year)
 
@@ -16,7 +16,6 @@ if today_est in us_holidays:
     print(f"Skipping update: Today is {us_holidays.get(today_est)}.")
     sys.exit(0)
 
-# 2. Omit ~10% of scheduled runs
 # Only applies to scheduled runs so manual "Run workflow" tests always work
 if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and random.random() < 0.10:
     print("Skipping update: Taking a random day off!")
